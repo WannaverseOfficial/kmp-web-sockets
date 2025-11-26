@@ -1,0 +1,13 @@
+$dokka.format:html-v1
+$dokka.linkExtension:html
+$dokka.location:com.wannaverse.websockets////PointingToDeclaration/websockets/com.wannaverse.websockets/index.html
+$dokka.location:com.wannaverse.websockets/WebSocketManager///PointingToDeclaration/websockets/com.wannaverse.websockets/-web-socket-manager/index.html
+$dokka.location:com.wannaverse.websockets/WebSocketManager/WebSocketManager/#kotlin.String/PointingToDeclaration/websockets/com.wannaverse.websockets/-web-socket-manager/-web-socket-manager.html
+$dokka.location:com.wannaverse.websockets/WebSocketManager/clear/#/PointingToDeclaration/websockets/com.wannaverse.websockets/-web-socket-manager/clear.html
+$dokka.location:com.wannaverse.websockets/WebSocketManager/connect/#/PointingToDeclaration/websockets/com.wannaverse.websockets/-web-socket-manager/connect.html
+$dokka.location:com.wannaverse.websockets/WebSocketManager/disconnect/#/PointingToDeclaration/websockets/com.wannaverse.websockets/-web-socket-manager/disconnect.html
+$dokka.location:com.wannaverse.websockets/WebSocketManager/flush/#/PointingToDeclaration/websockets/com.wannaverse.websockets/-web-socket-manager/flush.html
+$dokka.location:com.wannaverse.websockets/WebSocketManager/incomingMessages/#/PointingToDeclaration/websockets/com.wannaverse.websockets/-web-socket-manager/incoming-messages.html
+$dokka.location:com.wannaverse.websockets/WebSocketManager/send/#kotlin.ByteArray/PointingToDeclaration/websockets/com.wannaverse.websockets/-web-socket-manager/send.html
+$dokka.location:com.wannaverse.websockets/WebSocketManager/send/#kotlin.String/PointingToDeclaration/websockets/com.wannaverse.websockets/-web-socket-manager/send.html
+com.wannaverse.websockets
